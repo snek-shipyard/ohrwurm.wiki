@@ -134,11 +134,11 @@ If you have disabled auto update, you must run the update_index command on a reg
 
 # Search
 Accessing the search is possible with two different methods.
-1. Searching trough Bifrost API. 'http://localhost:8000/graphql':
+1. Searching trough Bifrost API. http://localhost:8000/graphq':
 ![image](https://user-images.githubusercontent.com/52858351/104197097-e0ae3080-5424-11eb-8474-e3018275b78c.png)
 ![image](https://user-images.githubusercontent.com/52858351/104197155-f4f22d80-5424-11eb-8b53-ecd44cc483fd.png)
 
-2. Searching directly on Elasticsearch node. `http://localhost:9200`:
+2. Searching directly on Elasticsearch node. http://localhost:9200:
 ![image](https://user-images.githubusercontent.com/52858351/104198811-f9b7e100-5426-11eb-9c4c-521eb06dfe74.png)
 ![image](https://user-images.githubusercontent.com/52858351/104198977-2e2b9d00-5427-11eb-865d-993db651aae8.png)
 
