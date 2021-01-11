@@ -142,3 +142,8 @@ Accessing the search is possible with two different methods.
 ![image](https://user-images.githubusercontent.com/52858351/104198811-f9b7e100-5426-11eb-9c4c-521eb06dfe74.png)
 ![image](https://user-images.githubusercontent.com/52858351/104198977-2e2b9d00-5427-11eb-865d-993db651aae8.png)
 
+
+
+
+> git checkout 028-add-basic-elasticsearch
+
