@@ -7,7 +7,8 @@ To take Elasticsearch for a test drive, you can create a hosted deployment on th
 
 The following guide refers to the best practices container implementation.
 
-![yeY7u](https://user-images.githubusercontent.com/52858351/104287660-0be16000-54b7-11eb-9aef-5757d38b1a0b.jpg)
+![Blank diagram-15](https://user-images.githubusercontent.com/52858351/104288887-b3ab5d80-54b8-11eb-9e5e-6085754dc311.png)
+
 
 
 ## Compose
