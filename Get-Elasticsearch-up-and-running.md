@@ -151,3 +151,5 @@ Accessing the search is possible with two different methods.
 
 > git checkout 028-add-basic-elasticsearch
 
+> Credits: elastic doc, wagtail doc
+
