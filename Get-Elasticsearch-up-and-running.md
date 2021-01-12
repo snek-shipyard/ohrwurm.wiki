@@ -7,6 +7,9 @@ To take Elasticsearch for a test drive, you can create a hosted deployment on th
 
 The following guide refers to the best practices container implementation.
 
+![yeY7u](https://user-images.githubusercontent.com/52858351/104287660-0be16000-54b7-11eb-9aef-5757d38b1a0b.jpg)
+
+
 ## Compose
 Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a YAML file to configure your application’s services.
 
